@@ -25,6 +25,23 @@ export const reviewSchema = z.object({
 });
 export type ReviewInput = z.infer<typeof reviewSchema>;
 
+/** Ids of reviews: a slug for hand-curated reviews or a uuid for submitted ones. */
+export const reviewIdSchema = z.string().regex(/^[A-Za-z0-9_-]{1,80}$/, "Invalid review id.");
+
+/** Anonymous per-browser token used to stop one browser liking a review twice. It is not an account or a login. */
+export const voterIdSchema = z.string().uuid("Invalid voter id.");
+
+export const commentSchema = z.object({
+  name: z.string().transform(clean).pipe(z.string().min(2, "Enter your name.").max(80, "Keep your name under 80 characters.")),
+  message: z
+    .string()
+    .transform(clean)
+    .pipe(z.string().min(2, "Write a comment before posting.").max(500, "Keep it under 500 characters.")),
+  /** Honeypot. Real visitors never fill this in. */
+  website: z.string().max(0).optional(),
+});
+export type CommentInput = z.infer<typeof commentSchema>;
+
 export const inquiryTypes = [
   "Project collaboration",
   "Job or internship",

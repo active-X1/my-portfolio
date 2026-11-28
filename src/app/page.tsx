@@ -27,7 +27,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             title="Featured projects"
-            description="Database-backed web applications built and deployed end to end."
+            description="Database-driven web products, from a rental marketplace to a social-post archiver, built end to end."
             action={{ label: "All projects", href: "/projects" }}
           />
           <ul className="mt-5 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-4 lg:gap-6">

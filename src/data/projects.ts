@@ -15,6 +15,145 @@ export const groupMeta: Record<ProjectGroup, { label: string }> = {
  */
 export const projects: Project[] = [
   {
+    slug: "homehub",
+    name: "HomeHub",
+    alias: "Multi-country rental marketplace",
+    summary:
+      "Rental marketplace that connects tenants directly with landlords, with multi-currency listings, location search and property verification.",
+    description:
+      "HomeHub is a multi-country rental marketplace that connects tenants directly with landlords, cutting out unnecessary agent costs and making property discovery easier. Tenants and landlords register with multi-country profiles, landlords list and manage properties in several currencies from a dashboard, and tenants browse, search by location and discover nearby homes. Property verification and listing moderation workflows sit behind the listings. Built in collaboration with Courage, founder of ScottyHub, to turn his product vision into a working platform.",
+    group: "web",
+    featured: true,
+    technologies: ["React", "TypeScript", "Vite", "Node.js", "Express.js", "PostgreSQL", "Drizzle ORM", "Clerk"],
+    languageStats: [
+      { name: "TypeScript", percent: 96.5 },
+      { name: "JavaScript", percent: 2 },
+      { name: "Other", percent: 1.5 },
+    ],
+    // Card and project-page image: a themed placeholder. Real screenshots go in `screenshots` below.
+    image: {
+      src: "/images/projects/homehub-placeholder.svg",
+      alt: "Placeholder preview for the HomeHub project",
+      width: 640,
+      height: 360,
+    },
+    screenshots: [
+      {
+        src: "/images/projects/homehub.png",
+        alt: "Screenshot of the HomeHub explore page showing a verified property listing, search, near-me and filter controls",
+        width: 1366,
+        height: 768,
+        caption: "HomeHub's explore page: search, near-me and filters above a verified property listing.",
+      },
+    ],
+    github: "https://github.com/active-X1/home-hub",
+    live: "https://home.scottyhub.co.zw/",
+    problem:
+      "Renters often pay agents just to find a home, and landlords struggle to reach tenants directly. HomeHub puts both sides on one platform.",
+    features: [
+      "Tenant and landlord registration",
+      "Multi-country user profiles",
+      "Multi-currency property listings",
+      "Property discovery and browsing",
+      "Location-based and nearby property search",
+      "Landlord dashboard and property management",
+      "Property verification workflows",
+      "Listing moderation",
+      "Authentication and account management",
+    ],
+    related: ["student-hub", "socialvault", "bridge-model-academy"],
+  },
+  {
+    slug: "socialvault",
+    name: "SocialVault",
+    alias: "Social post archiver",
+    summary:
+      "Self-hosted app that saves posts, images and videos from social links, with a FastAPI job queue and an installable Next.js web app.",
+    description:
+      "SocialVault 2.0 is a personal archiving app. Paste a link from TikTok, Instagram, Facebook, Threads, LinkedIn, X or Pinterest and a FastAPI backend queues the job, extracts the post, stores the media and its metadata, and shows live status in a Next.js web app. Text posts are kept as a clean card that can be exported as an image, media is saved to a searchable library with thumbnails, and the installable PWA can hand files to the phone's share sheet. It runs with Docker Compose and has a pytest suite and a GitHub Actions pipeline.",
+    group: "web",
+    featured: true,
+    technologies: ["Python", "FastAPI", "TypeScript", "Next.js", "React", "Tailwind CSS", "SQLite", "yt-dlp", "Docker", "pytest"],
+    languageStats: [
+      { name: "Python", percent: 47.7 },
+      { name: "TypeScript", percent: 46.3 },
+      { name: "JavaScript", percent: 3.6 },
+      { name: "CSS", percent: 1.3 },
+      { name: "Dockerfile", percent: 1.1 },
+    ],
+    image: {
+      src: "/images/projects/socialvault-placeholder.svg",
+      alt: "Placeholder preview for the SocialVault project",
+      width: 640,
+      height: 360,
+    },
+    screenshots: [
+      {
+        src: "/images/projects/socialvault.png",
+        alt: "Screenshot of the SocialVault home screen with a link field, save buttons and recent saves",
+        width: 1366,
+        height: 768,
+        caption: "SocialVault's quick-save screen with the link field and the most recent saves.",
+      },
+    ],
+    github: "https://github.com/active-X1/social-vault",
+    problem:
+      "Posts disappear, and saving them by hand means screenshots and scattered downloads. SocialVault keeps them in one searchable library you control.",
+    scope:
+      "A single-user tool with no login, meant to run privately. There are no official download APIs for these platforms, so extraction relies on public pages and yt-dlp and can need updating when a platform changes.",
+    features: [
+      "Quick Save screen with recent saves",
+      "Background job queue with live status",
+      "Support for TikTok, Instagram, Facebook, Threads, LinkedIn, X and Pinterest links",
+      "Extractor strategies tried in order (yt-dlp, OpenGraph, fxtwitter for X)",
+      "Text posts saved as cards you can export as images",
+      "Paginated, searchable library with thumbnails",
+      "Installable PWA with an offline page and Android share target",
+      "Docker Compose setup, pytest tests and CI",
+    ],
+    related: ["homehub", "cyrusbot", "student-hub"],
+  },
+  {
+    slug: "bridge-model-academy",
+    name: "Bridge Model Academy",
+    alias: "School website and installable PWA",
+    summary:
+      "School website built as an installable, offline-capable progressive web app, with events, a blog, a gallery and an admin area.",
+    description:
+      "A website for Bridge Model Academy built as an installable progressive web application. Visitors get a school homepage, events, a blog with announcements, an about section and a gallery, with a light and dark theme. The app can be installed on a phone or computer and viewed offline, and an administrative interface manages student, teacher, post and event records.",
+    group: "web",
+    technologies: ["React", "TypeScript", "Vite", "CSS", "Vite PWA"],
+    languageStats: [
+      { name: "TypeScript", percent: 76.5 },
+      { name: "CSS", percent: 22.5 },
+      { name: "HTML", percent: 1 },
+    ],
+    image: {
+      src: "/images/projects/bridge-model-academy-placeholder.svg",
+      alt: "Placeholder preview for the Bridge Model Academy project",
+      width: 640,
+      height: 360,
+    },
+    github: "https://github.com/active-X1/bridge-model-academy",
+    live: "https://bridgemodelacademy.vercel.app",
+    problem:
+      "A school needs a public website that parents can open on any phone, even with a weak connection, and a simple way for staff to keep its records and posts up to date.",
+    scope:
+      "Records are stored in the browser's local storage on the device that added them, so this is a school website with administrative features rather than a cloud-synchronised school management system. The admin password is checked in the browser, so it hides the admin view but is not server-side security. Adding and editing are disabled offline; viewing works offline.",
+    features: [
+      "School homepage",
+      "Events",
+      "Blog and announcements",
+      "About section",
+      "Gallery",
+      "Student and teacher management (administrative interface)",
+      "Light and dark theme switching",
+      "Installable PWA",
+      "Offline viewing",
+    ],
+    related: ["homehub", "student-hub", "campus-desk"],
+  },
+  {
     slug: "student-hub",
     name: "Student Hub",
     progress: 80,
@@ -44,9 +183,9 @@ export const projects: Project[] = [
         width: 1348,
         height: 684,
       caption: "The Student Hub progressive web app for student collaboration and academic management.",
-      },https://github.com/active-X1/student-hub
+      },
     ],
-    github: "",
+    github: "https://github.com/active-X1/student-hub",
     problem:
       "Students in a department need one place to follow academic announcements, read department feeds and manage assignments.",
     features: [
@@ -126,6 +265,15 @@ export const projects: Project[] = [
       width: 640,
       height: 360,
     },
+    screenshots: [
+      {
+        src: "/images/projects/campus-desk.png",
+        alt: "Screenshot of the Campus Desk web interface showing student statistics, a searchable student list and students by course",
+        width: 1366,
+        height: 768,
+        caption: "The Campus Desk web interface: statistics, search and sorting, CSV export and students by course.",
+      },
+    ],
     github: "https://github.com/active-X1/Student-Management-System",
     problem:
       "Schools and departments need to keep student records organised, searchable and exportable, on whichever device is at hand.",
@@ -157,6 +305,15 @@ export const projects: Project[] = [
       width: 640,
       height: 360,
     },
+    screenshots: [
+      {
+        src: "/images/projects/cyrusbot.png",
+        alt: "Screenshot of the CyrusBot terminal setup offering phone-number pairing or QR code pairing",
+        width: 1366,
+        height: 768,
+        caption: "CyrusBot's setup screen, offering pairing by phone number or by scanning a QR code in WhatsApp.",
+      },
+    ],
     github: "https://github.com/active-X1/CyrusBot",
     problem: "Automating conversations, group management and utilities on WhatsApp from one modular bot.",
     features: [
@@ -224,6 +381,15 @@ export const projects: Project[] = [
       width: 640,
       height: 360,
     },
+    screenshots: [
+      {
+        src: "/images/projects/maths-frenzy.png",
+        alt: "Screenshot of the Maths Frenzy desktop game showing a timed question, score and calculator button",
+        width: 1366,
+        height: 768,
+        caption: "The Maths Frenzy desktop interface mid-game, with the countdown, score and built-in calculator.",
+      },
+    ],
     github: "https://github.com/active-X1/Maths-Frenzy",
     problem: "Practising quick mental arithmetic with a game that adds time pressure.",
     features: [
@@ -293,11 +459,10 @@ export const projects: Project[] = [
     screenshots: [
       {
         src: "/images/projects/brightness.png",
-        alt: "Screenshot of the Brightness Controller interface",
-        width: 495,
-        height: 225,
-      caption: "The CustomTkinter interface of the Brightness Controller.",
-        fit: "contain",
+        alt: "Screenshot of the Brightness Controller window and its About dialog running beside the source code in VS Code",
+        width: 1366,
+        height: 768,
+        caption: "The Brightness Controller and its About dialog, running from the project's source in VS Code.",
       },
     ],
     github: "https://github.com/active-X1/brightness_controller",

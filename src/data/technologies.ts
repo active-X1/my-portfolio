@@ -40,6 +40,10 @@ export const techCategories: TechCategory[] = [
       { id: "tkinter", name: "Tkinter", iconKeys: [], fallback: "monitor", projectKeys: ["Tkinter"] },
       { id: "customtkinter", name: "CustomTkinter", iconKeys: [], fallback: "monitor", projectKeys: ["CustomTkinter"] },
       { id: "kivy", name: "Kivy", iconKeys: ["siKivy"], fallback: "monitor", projectKeys: ["Kivy"] },
+      { id: "nextjs", name: "Next.js", iconKeys: ["siNextdotjs"], projectKeys: ["Next.js"] },
+      { id: "vite", name: "Vite", iconKeys: ["siVite"], projectKeys: ["Vite"] },
+      { id: "tailwind", name: "Tailwind CSS", iconKeys: ["siTailwindcss"], projectKeys: ["Tailwind CSS"] },
+      { id: "pwa", name: "Progressive Web Apps", iconKeys: [], fallback: "monitor", projectKeys: ["Vite PWA"] },
     ],
   },
   {
@@ -59,6 +63,7 @@ export const techCategories: TechCategory[] = [
       { id: "postgresql", name: "PostgreSQL", iconKeys: ["siPostgresql"], projectKeys: ["PostgreSQL"] },
       { id: "sqlite", name: "SQLite", iconKeys: ["siSqlite"], projectKeys: ["SQLite"] },
       { id: "supabase", name: "Supabase", iconKeys: ["siSupabase"], projectKeys: ["Supabase"] },
+      { id: "drizzle", name: "Drizzle ORM", iconKeys: ["siDrizzle"], fallback: "database", projectKeys: ["Drizzle ORM"] },
       { id: "json", name: "JSON", iconKeys: ["siJson"], fallback: "braces", projectKeys: ["JSON"] },
       { id: "csv", name: "CSV", iconKeys: [], fallback: "file", projectKeys: ["CSV"] },
       { id: "dataclasses", name: "Dataclasses", iconKeys: [], fallback: "braces", projectKeys: ["Dataclasses"] },
@@ -71,6 +76,8 @@ export const techCategories: TechCategory[] = [
       { id: "rest", name: "REST APIs", iconKeys: [], fallback: "plug", projectKeys: ["REST APIs"] },
       { id: "baileys", name: "Baileys", iconKeys: [], fallback: "bot", projectKeys: ["Baileys"] },
       { id: "openrouter", name: "OpenRouter", iconKeys: ["siOpenrouter"], fallback: "plug", projectKeys: ["OpenRouter"] },
+      { id: "clerk", name: "Clerk", iconKeys: ["siClerk"], fallback: "plug", projectKeys: ["Clerk"] },
+      { id: "ytdlp", name: "yt-dlp", iconKeys: [], fallback: "terminal", projectKeys: ["yt-dlp"] },
     ],
   },
   {
@@ -87,6 +94,8 @@ export const techCategories: TechCategory[] = [
     items: [
       { id: "git", name: "Git", iconKeys: ["siGit"], projectKeys: [] },
       { id: "github", name: "GitHub", iconKeys: ["siGithub"], projectKeys: [] },
+      { id: "docker", name: "Docker", iconKeys: ["siDocker"], projectKeys: ["Docker"] },
+      { id: "githubactions", name: "GitHub Actions", iconKeys: ["siGithubactions"], fallback: "cloud", projectKeys: [] },
       { id: "vscode", name: "Visual Studio Code", iconKeys: ["siVisualstudiocode"], fallback: "code", projectKeys: [] },
     ],
   },

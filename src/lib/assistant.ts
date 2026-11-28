@@ -8,6 +8,7 @@ import { personalFacts, faq, birthDate } from "@/data/ai-knowledge";
 import { faqs as siteFaqs } from "@/data/faqs";
 import { getAllPosts } from "@/lib/blog";
 import { allNav } from "@/data/navigation";
+import { staticReviews } from "@/data/reviews";
 
 export function currentAge(now = new Date()): number {
   const [y, m, d] = birthDate.split("-").map(Number);
@@ -38,6 +39,7 @@ function knowledge(): string {
       `- ${p.name}${p.alias ? ` (${p.alias})` : ""} [${groupMeta[p.group].label}${p.featured ? ", featured" : ""}]: ${p.description}`,
       `  Completion: ${p.progress !== undefined && p.progress < 100 ? `about ${p.progress}% complete (still in progress)` : "complete"}.`,
       p.problem ? `  Purpose: ${p.problem}` : "",
+      p.scope ? `  Scope: ${p.scope}` : "",
       `  Project page: ${siteConfig.url}/projects/${p.slug}`,
       `  Features: ${p.features.join("; ")}.`,
       `  Technologies: ${p.technologies.join(", ")}.`,
@@ -67,7 +69,14 @@ function knowledge(): string {
     );
   }
   lines.push("", "PAGES ON HIS WEBSITE", ...allNav.map((n) => `- ${n.label}: ${siteConfig.url}${n.href}`));
-  lines.push("", "OTHER FACTS ON HIS SITE", "He has no certificates listed yet and no published reviews yet. Each project page has screenshots; some show a placeholder until a real screenshot is added.");
+  lines.push("", "OTHER FACTS ON HIS SITE", "He has no certificates listed yet. Each project page has screenshots; some show a placeholder until a real screenshot is added.");
+  lines.push("", "REVIEWS ON HIS SITE (visitor likes and comments are not part of these)");
+  if (staticReviews.length === 0) lines.push("He has no published reviews yet.");
+  for (const r of staticReviews) {
+    lines.push(
+      `- ${r.name}${r.role ? `, ${r.role}` : ""}${r.organization ? ` (${r.organization})` : ""}${r.rating ? `, rated ${r.rating}/5` : ""}: ${r.message}`,
+    );
+  }
   lines.push("", "CONTACT", `Email: ${siteConfig.email}`, `Phone / WhatsApp: ${siteConfig.phone}`);
   for (const s of socials) lines.push(`${s.label}: ${s.href}`);
   if (personalFacts.length > 0) lines.push("", "ADDITIONAL FACTS FROM CYRUS", ...personalFacts.map((f) => `- ${f}`));

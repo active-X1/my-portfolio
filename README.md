@@ -47,6 +47,8 @@ npm run build && npm start
 Automation & AI or Interactive Applications; `featured: true` adds it to the Featured tab and the home page.
 There are no beginner/intermediate/advanced labels.
 
+**Project scope note:** the optional `scope` field on a project adds a short "Scope" section to its page. Use it to say plainly what a project is and is not (Bridge Model Academy keeps records in browser storage; SocialVault is single-user).
+
 **Project images:** every project has a themed SVG placeholder (`public/images/projects/<slug>-placeholder.svg`) used on its card and at
 the top of its page. Real screenshots go in the project's `screenshots` list in `src/data/projects.ts` and appear under
 "Screenshots" on the project page (click one to open it full size). Add `fit: "contain"` for small or unusually shaped screenshots.
@@ -93,6 +95,21 @@ Reviews are stored in Supabase, never in browser storage.
 Without these variables the review form shows that submissions are not enabled and nothing is sent.
 Spam protection: a hidden honeypot field, server-side validation, and an in-memory rate limit. The rate limit is per
 serverless instance, so add a shared limiter or CAPTCHA if you see abuse.
+
+### Likes and comments on reviews
+
+Each review card has a Like button and a Comments area (`src/components/reviews/review-engagement.tsx`).
+
+- **With Supabase configured** they use the same backend as the reviews: `review_likes` and `review_comments` tables plus two SQL
+  functions (run the second half of `supabase/schema.sql`). Likes are shared by all visitors, one per browser (an anonymous random
+  token, not an account). Comments arrive as `pending`; set `status` to `approved` in the Table editor to show one.
+  API routes: `GET /api/reviews/[id]/engagement`, `POST /api/reviews/[id]/like`, `POST /api/reviews/[id]/comments`.
+- **Without Supabase** the same controls work as a demo using `localStorage` (`src/lib/engagement-local.ts`). That data stays in one
+  browser, is not shared or moderated, and the page says so. Counts always start at zero; nothing is pre-filled.
+- The per-IP rate limit is in memory per serverless instance, and a determined person can mint extra voter tokens, so treat like
+  counts as friendly rather than authoritative. Add a shared limiter or CAPTCHA if you see abuse.
+- A review's `id` is the key its likes and comments are stored under. Do not rename it once published.
+- `rating` is optional on a review (leave it out if the person gave none). Half ratings such as 4.5 show as partly filled stars.
 
 ## Contact form delivery
 

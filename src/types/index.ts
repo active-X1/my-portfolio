@@ -41,6 +41,8 @@ export interface Project {
   github?: string;
   live?: string;
   problem?: string;
+  /** Honest note on what the project is and is not (storage model, security scope, integrations). Shown on the project page. */
+  scope?: string;
   features: string[];
   related?: string[];
 }
@@ -115,10 +117,21 @@ export interface Review {
   name: string;
   role?: string;
   organization?: string;
-  rating: number;
+  /** 1-5. Leave out when the reviewer did not give a star rating, so none is invented. */
+  rating?: number;
   message: string;
+  /** Shown in small print under the quote, for example to say it is written up from spoken feedback. */
+  note?: string;
   date: string;
   projectSlug?: string;
+}
+
+/** A visitor comment on a review. Only approved comments are ever shown. */
+export interface ReviewComment {
+  id: string;
+  name: string;
+  message: string;
+  createdAt: string;
 }
 
 export type BlogCategory =

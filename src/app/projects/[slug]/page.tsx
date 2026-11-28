@@ -89,6 +89,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
 
           <Block title="Overview">{project.description}</Block>
           {project.problem && <Block title="Problem addressed">{project.problem}</Block>}
+          {project.scope && <Block title="Scope">{project.scope}</Block>}
 
           <Block title="Main functionality">
             <ul className="grid gap-x-8 gap-y-1.5 sm:grid-cols-2">

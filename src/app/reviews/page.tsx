@@ -28,10 +28,10 @@ export default async function ReviewsPage() {
         description="Feedback from people I have actually worked with. Every review is checked by me before it is shown."
       />
       <Container className="space-y-12 py-8 sm:space-y-16 sm:py-12">
-        {summary ? (
+        {reviews.length > 0 ? (
           <>
-            <ReviewSummary summary={summary} />
-            <ul className="grid gap-6 md:grid-cols-2">
+            {summary && <ReviewSummary summary={summary} />}
+            <ul className={reviews.length === 1 ? "grid max-w-3xl gap-6" : "grid gap-6 md:grid-cols-2 md:items-start"}>
               {reviews.map((r) => (
                 <li key={r.id}>
                   <ReviewCard review={r} />
@@ -41,7 +41,7 @@ export default async function ReviewsPage() {
           </>
         ) : (
           <EmptyState icon={MessageSquareQuote} title="No reviews yet">
-            I have not published any reviews, so there is no rating to show. If you have worked with me, you are welcome to leave
+            I have not published any reviews, so there is nothing to show. If you have worked with me, you are welcome to leave
             one below.
           </EmptyState>
         )}

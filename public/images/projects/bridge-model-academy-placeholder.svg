@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Bridge Model Academy project preview placeholder</title>
+  <desc id="d">An arched bridge over water beside an open book with the text Bridge Model Academy.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1f24"/><stop offset="1" stop-color="#091519"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <g transform="translate(320 30)">
+    <path d="M-120 86 H-86 C-72 38 -32 24 0 24 C32 24 72 38 86 86 H120" fill="none" stroke="#f4b93e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="-120" y1="86" x2="120" y2="86" stroke="#ffffff" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round">
+      <line x1="-56" y1="86" x2="-56" y2="42"/><line x1="-28" y1="86" x2="-28" y2="30"/><line x1="0" y1="86" x2="0" y2="26"/><line x1="28" y1="86" x2="28" y2="30"/><line x1="56" y1="86" x2="56" y2="42"/>
+    </g>
+    <path d="M-120 104 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(246 152)">
+    <path d="M74 6 C54 -4 24 -4 4 6 V50 C24 40 54 40 74 50 Z" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M74 6 C94 -4 124 -4 144 6 V50 C124 40 94 40 74 50 Z" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round"/>
+    <g fill="#ffffff" fill-opacity="0.22"><rect x="16" y="14" width="42" height="5" rx="2.5"/><rect x="16" y="26" width="34" height="5" rx="2.5"/><rect x="90" y="14" width="42" height="5" rx="2.5"/><rect x="90" y="26" width="34" height="5" rx="2.5"/></g>
+    <rect x="16" y="37" width="20" height="5" rx="2.5" fill="#f4b93e"/>
+  </g>
+  <text x="320" y="248" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="2" fill="#ffffff" textLength="500" lengthAdjust="spacingAndGlyphs">BRIDGE MODEL ACADEMY</text>
+  <text x="320" y="274" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#ffffff" fill-opacity="0.6">School website and PWA</text>
+  <rect x="254" y="298" width="132" height="28" rx="14" fill="#f4b93e"/>
+  <text x="320" y="317" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#091519">Project Preview</text>
+</svg>

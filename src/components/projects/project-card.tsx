@@ -22,7 +22,7 @@ export function ProjectCard({ project, layout = "compact" }: { project: Project;
   return (
     <article
       className={cn(
-        "flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card sm:rounded-xl",
+        "group flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card transition-colors duration-200 hover:border-accent/50 sm:rounded-xl",
         featured && "md:flex-row",
       )}
     >

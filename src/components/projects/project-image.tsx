@@ -55,7 +55,7 @@ export function ProjectImage({
           fill
           sizes={sizes}
           priority={priority}
-          className={imageFitClass(project.image)}
+          className={cn(imageFitClass(project.image), "transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.03]")}
         />
       ) : (
         <ProjectPlaceholder name={project.name} />
