@@ -74,7 +74,7 @@ function knowledge(): string {
   if (staticReviews.length === 0) lines.push("He has no published reviews yet.");
   for (const r of staticReviews) {
     lines.push(
-      `- ${r.name}${r.role ? `, ${r.role}` : ""}${r.organization ? ` (${r.organization})` : ""}${r.rating ? `, rated ${r.rating}/5` : ""}: ${r.message}`,
+      `- ${r.name}${r.role ? `, ${r.role}` : ""}${r.organization ? ` (${r.organization})` : ""}${r.rating ? `, rated ${r.rating}/5` : ""}: ${r.message}${r.note ? ` (Note on the site: ${r.note})` : ""}`,
     );
   }
   lines.push("", "CONTACT", `Email: ${siteConfig.email}`, `Phone / WhatsApp: ${siteConfig.phone}`);

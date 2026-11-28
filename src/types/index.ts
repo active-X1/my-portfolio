@@ -43,6 +43,8 @@ export interface Project {
   problem?: string;
   /** Honest note on what the project is and is not (storage model, security scope, integrations). Shown on the project page. */
   scope?: string;
+  /** Optional longer write-up. Each section is a heading with one or more paragraphs. */
+  caseStudy?: { heading: string; body: string[] }[];
   features: string[];
   related?: string[];
 }

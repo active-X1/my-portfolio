@@ -24,4 +24,27 @@ export const staticReviews: Review[] = [
     date: "2026-11-28",
     projectSlug: "homehub",
   },
+  {
+    id: "cyprian-yakubu-bridge-model-academy",
+    name: "Cyprian Yakubu",
+    role: "Proprietor",
+    organization: "Bridge Model Academy",
+    rating: 4.5,
+    message:
+      "I only asked for a website. I never imagined it could be built the way Cyrus built it. Everything we wanted was there, and he went further than I expected. It is excellent work and I am very happy with it.",
+    note: "Cyprian Yakubu is my father. Written up from his feedback on the Bridge Model Academy website, which I built for the school.",
+    date: "2026-11-28",
+    projectSlug: "bridge-model-academy",
+  },
+  {
+    id: "elite-ballers-fc",
+    name: "Elite Ballers FC",
+    role: "Football club",
+    rating: 4,
+    message:
+      "We were happy with the project. It was exactly what we wanted, and Cyrus went beyond what we had imagined for the club.",
+    note: "Written up from the club\u2019s feedback on its management platform.",
+    date: "2026-11-28",
+    projectSlug: "elite-ballers-fc",
+  },
 ];

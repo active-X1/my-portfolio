@@ -50,6 +50,38 @@ export const projects: Project[] = [
     live: "https://home.scottyhub.co.zw/",
     problem:
       "Renters often pay agents just to find a home, and landlords struggle to reach tenants directly. HomeHub puts both sides on one platform.",
+    caseStudy: [
+      {
+        heading: "The goal",
+        body: [
+          "Finding a rental usually means going through an agent, and paying for it. HomeHub lets a tenant find and contact a landlord directly, and lets a landlord list a property and reach tenants without an agent in between.",
+        ],
+      },
+      {
+        heading: "What I built",
+        body: [
+          "A two-sided marketplace. Tenants browse and search listings by location, including homes near them. Landlords register, list properties in their own currency and manage them from a dashboard. Profiles are multi-country, so one platform serves renters and landlords in different countries.",
+        ],
+      },
+      {
+        heading: "Keeping listings trustworthy",
+        body: [
+          "Renting directly only works if people can trust what they see. Property verification and listing moderation workflows sit behind the listings, so homes can be checked and verified ones are marked as such.",
+        ],
+      },
+      {
+        heading: "Working with the founder",
+        body: [
+          "HomeHub began as Courage Maposa's product vision. As founder of ScottyHub, he brought the idea and I worked with him to turn it into a working platform. He described the result as beyond what he expected.",
+        ],
+      },
+      {
+        heading: "How it is built",
+        body: [
+          "React, TypeScript and Vite on the front end; Node.js and Express.js on the server; PostgreSQL with Drizzle ORM for data; and Clerk for authentication.",
+        ],
+      },
+    ],
     features: [
       "Tenant and landlord registration",
       "Multi-country user profiles",
