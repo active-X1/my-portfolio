@@ -264,7 +264,7 @@ export const projects: Project[] = [
       },
     ],
     github: "https://github.com/active-X1/elite_ballers_fc",
-    live: "https://elite-ballers-fc.onrender.com/",
+    live: "https://elite-ballers-fc.vercel.app/",
     problem:
       "A football club needs one place to manage its players, fixtures, results, news and weekly dues, with a secure area for administrators.",
     features: [
